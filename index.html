@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en" style="background:#06021b">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#06021b" />
+
+    <title>Lucky — Full-Stack Software Developer</title>
+    <meta
+      name="description"
+      content="Lucky (Hatpac11-11) — Full-stack software developer from Rwanda. Building inventory systems, educational software, business solutions and beautiful interfaces with React, Node.js and Laravel."
+    />
+    <meta name="author" content="Lucky" />
+    <meta name="keywords" content="Lucky, Hatpac11-11, full-stack developer, React developer, Rwanda, portfolio, software developer, Node.js, Laravel, MySQL" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Lucky — Full-Stack Software Developer" />
+    <meta property="og:description" content="Building inventory systems, educational software, business solutions and beautiful interfaces." />
+    <meta property="og:site_name" content="Lucky Portfolio" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Lucky — Full-Stack Software Developer" />
+    <meta name="twitter:description" content="Building inventory systems, educational software, business solutions and beautiful interfaces." />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Sora:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flash: apply theme class before first paint -->
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("theme");
+          var dark = t ? t === "dark" : true;
+          document.documentElement.classList.toggle("dark", dark);
+          document.documentElement.classList.toggle("light", !dark);
+        } catch (e) {
+          document.documentElement.classList.add("dark");
+        }
+      })();
+    </script>
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Lucky",
+        "alternateName": "Hatpac11-11",
+        "jobTitle": "Full-Stack Software Developer",
+        "url": "https://github.com/Hatpac11-11",
+        "sameAs": ["https://github.com/Hatpac11-11"],
+        "address": { "@type": "PostalAddress", "addressLocality": "Kigali", "addressCountry": "RW" },
+        "knowsAbout": ["React", "Node.js", "Laravel", "MySQL", "TypeScript", "UI/UX Design"]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
